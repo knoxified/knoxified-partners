@@ -161,7 +161,7 @@ export async function signAgreement(formData: FormData) {
     record = await buildRecord({
       partnerId,
       refCode,
-      referralLink: `https://knoxified.org/?ref=${refCode}`,
+      referralLink: `https://knoxified.app/?ref=${refCode}`,
       name: state.name,
       company: state.company || "",
       email,
@@ -218,7 +218,7 @@ export async function signAgreement(formData: FormData) {
         "Attached is your signed agreement, its signing record, and an independent timestamp token. Keep them: anyone can use the fingerprint below to confirm the agreement has not changed.",
         stamp.ok ? "The independent timestamp was obtained successfully." : "The independent timestamp is being retried automatically and will be available in your dashboard shortly.",
       ],
-      stats: [["Referral link", `knoxified.org/?ref=${refCode}`], ["Agreement SHA-256", finished.sha256.slice(0, 32) + "…"]],
+      stats: [["Referral link", `knoxified.app/?ref=${refCode}`], ["Agreement SHA-256", finished.sha256.slice(0, 32) + "…"]],
       cta: { label: "Open your dashboard", url: `${publicUrl()}/p/${partnerId}?welcome=1` },
       footnote: `Full fingerprint: ${finished.sha256}`,
     });

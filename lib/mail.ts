@@ -7,7 +7,7 @@ export const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 
 export function publicUrl(): string {
-  return (process.env.PUBLIC_URL || "https://partners.knoxified.org").replace(/\/$/, "");
+  return (process.env.PUBLIC_URL || "https://partners.knoxified.app").replace(/\/$/, "");
 }
 
 export async function sendMail(opts: {
@@ -86,7 +86,7 @@ ${c.paragraphs.map((p) => `<p style="margin:0 0 12px;">${esc(p)}</p>`).join("")}
 ${stats}${cta}
 ${c.footnote ? `<p style="margin:20px 0 0;color:#94a3b8;font-size:12px;">${esc(c.footnote)}</p>` : ""}
 </td></tr></table>
-<p style="color:#94a3b8;font-size:11px;margin:14px 0 0;">Knoxified affiliate program · affiliates@knoxified.org</p>
+<p style="color:#94a3b8;font-size:11px;margin:14px 0 0;">Knoxified affiliate program · affiliates@knoxified.app</p>
 </td></tr></table></body></html>`;
   const text = [
     c.title,

@@ -24,7 +24,7 @@ export default async function PartnerOverview({ params, searchParams }: { params
   const goal = nextGoal(partner);
   const badges = milestones(partner);
   const cur = partner.currency;
-  const mainSite = (process.env.MAIN_SITE_URL || "https://knoxified.org").replace(/\/$/, "");
+  const mainSite = (process.env.MAIN_SITE_URL || "https://knoxified.app").replace(/\/$/, "");
   const recent = payments.slice(0, 5);
 
   return (

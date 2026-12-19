@@ -39,7 +39,7 @@ export default function PublicTermsPage() {
       </div>
 
       <p className="mt-8 text-center text-sm text-slate-500">
-        Questions? Email affiliates@knoxified.org · <Link href="/join" className="text-cyan-400 hover:underline">Join the program</Link>
+        Questions? Email affiliates@knoxified.app · <Link href="/join" className="text-cyan-400 hover:underline">Join the program</Link>
       </p>
     </main>
   );
